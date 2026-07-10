@@ -1,0 +1,17 @@
+# === .NET Build and Output Artifacts ===
+bin/
+obj/
+Log/
+appsettings.Development.json
+
+# === User-Specific IDE Settings ===
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# === Operating System Files ===
+.DS_Store
+Thumbs.db
